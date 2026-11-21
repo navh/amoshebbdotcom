@@ -1,7 +1,7 @@
 #set document(title: "Amos Hebb – CV", author: "Amos Hebb")
 #set page(paper: "a4", margin: (x: 1.6cm, top: 1.4cm, bottom: 1.4cm))
-#set text(font: "STIX Two Text", size: 10.5pt)
-#show raw: set text(font: "Victor Mono", weight: 500, size: 0.92em)
+#set text(font: "Inter", size: 9.5pt)
+#show raw: set text(font: "Inter Monoslab", size: 1.25em)
 #set par(spacing: 0.55em, leading: 0.55em)
 #show link: it => underline(it)
 
