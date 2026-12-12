@@ -1,41 +1,41 @@
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-Regular.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-Italic.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-SemiBold.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-SemiBold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-SemiBoldItalic.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-SemiBoldItalic.woff2") format("woff2");
   font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-Bold.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Fira Sans";
-  src: url("/fonts/FiraSans-BoldItalic.woff2") format("woff2");
+  font-family: "FiraGO";
+  src: url("/fonts/FiraGO-BoldItalic.woff2") format("woff2");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -67,7 +67,7 @@ body {
   max-width: 740px;
   margin: 3rem auto;
   padding: 0 1.25rem;
-  font-family: "Fira Sans", system-ui, sans-serif;
+  font-family: "FiraGO", system-ui, sans-serif;
   font-size: 1.125rem;
   line-height: 1.6;
   color: #000;
@@ -90,7 +90,7 @@ a { color: #000; text-decoration: underline; text-underline-offset: 2px; }
 a:visited { color: #000; }
 a:hover { text-decoration-thickness: 2px; }
 
-/* Fira Mono shares Fira Sans' x-height, so code sits at the text size. */
+/* Fira Mono shares FiraGO's x-height, so code sits at the text size. */
 code, pre {
   font-family: "Fira Mono", ui-monospace, monospace;
   font-size: 1em;
