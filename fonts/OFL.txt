@@ -1,15 +1,5 @@
-Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
-Inter Math modifications: Copyright (c) 2026 Luc Potage
-Copyright (c) 2010-2019, Łukasz Dziedzic (dziedzic@typoland.com),
-with Reserved Font Name Lato.
-Copyright (c) 2018-2021, Xiangdong Zeng <xdzeng96@gmail.com>.
-Copyright (c) 2020-2024, Chenjing Bu <buchenjing@gmail.com>.
-Copyright (c) 2024, Daniel Flipo <daniel.flipo@free.fr>
-Copyright (c) 2010, 2011 Daniel Rhatigan (sparky@ultrasparky.org) with Reserved Font Name Astloch.
-Copyright 2023 The Playwrite Project Authors (https://github.com/TypeTogether/Playwrite)
-Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math)
-Copyright (c) 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net)
-Inter Math Complete and Inter Monoslab modifications: Copyright (c) 2026 Amos Hebb
+Fira Sans and Fira Mono: Digitized data copyright 2012-2018: The Mozilla Foundation, Telefonica S.A., Carrois Corporate GbR and bBox Type GmbH.
+Fira Math: Copyright (C) 2018–2020 Xiangdong Zeng.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -28,7 +18,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded,
+fonts, including any derivative works, can be bundled, embedded, 
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -54,7 +44,7 @@ new environment.
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
 
-PERMISSION AND CONDITIONS
+PERMISSION & CONDITIONS
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of the Font Software, to use, study, copy, merge, embed, modify,
 redistribute, and sell modified and unmodified copies of the Font
